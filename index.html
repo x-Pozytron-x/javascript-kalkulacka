@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="cs-cz">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kalkulačka</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Kalkulačka</h1>
+  <div class="calculator">
+    Zadejte číslo A:
+    <input type="number" id="a" />
+    Zadejte číslo B:
+    <input type="number" id="b" />
+    <div class="buttons">
+      <button onclick="add()">Sečíst</button>
+      <button onclick="subtract()">Odečíst</button>
+      <!--- <button onclick="multiply()">Násobit</button> -->
+      <!--- <button onclick="divide()">Dělit</button> -->
+    </div>
+    <div id="result"></div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
