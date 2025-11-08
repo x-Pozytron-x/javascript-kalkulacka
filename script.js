@@ -36,12 +36,12 @@ function subtract() {
 }
 
 // Implementujte funkci násobení 
-/*
+
 function multiply() {
   const { a, b } = getValues();
   document.getElementById('result').innerText = 'Výsledek: ' + (a * b);
 }
-*/
+
 
 // Implementujte funkci dělení
 /*
