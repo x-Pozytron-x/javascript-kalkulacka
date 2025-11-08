@@ -44,7 +44,7 @@ function multiply() {
 
 
 // Implementujte funkci dělení
-/*
+
 function divide() {
   const { a, b } = getValues();
   if (b === 0) {
@@ -53,4 +53,4 @@ function divide() {
     document.getElementById('result').innerText = 'Výsledek: ' + (a / b);
   }
 }
-*/
+
