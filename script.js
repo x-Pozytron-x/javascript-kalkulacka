@@ -27,19 +27,19 @@ function getValues() {
   
 function add() {
   const { a, b } = getValues();
-  document.getElementById('result').innerText = 'Výsledek: ' + (a + b);
+  document.getElementById('result').innerText = 'ADJUSTVýsledek: ' + (a + b);
 }
   
 function subtract() {
   const { a, b } = getValues();
-  document.getElementById('result').innerText = 'Výsledek: ' + (a - b);
+  document.getElementById('result').innerText = 'ADJUSTVýsledek: ' + (a - b);
 }
 
 // Implementujte funkci násobení 
 
 function multiply() {
   const { a, b } = getValues();
-  document.getElementById('result').innerText = 'Výsledek: ' + (a * b);
+  document.getElementById('result').innerText = 'ADJUSTVýsledek: ' + (a * b);
 }
 
 
@@ -50,7 +50,7 @@ function divide() {
   if (b === 0) {
     document.getElementById('result').innerText = 'Chyba: Nelze dělit nulou!';
   } else {
-    document.getElementById('result').innerText = 'Výsledek: ' + (a / b);
+    document.getElementById('result').innerText = 'ADJUSTVýsledek: ' + (a / b);
   }
 }
 
